@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OnlyPDF Scanner — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --badge-bg: #ecfdf5;
+      --badge-fg: #047857;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --surface: #161e2e;
+        --surface-soft: #1e293b;
+        --primary: #3b82f6;
+        --primary-dark: #2563eb;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #263145;
+        --badge-bg: #064e3b;
+        --badge-fg: #34d399;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.4px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-fg);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .note {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--text);
+      margin-top: 12px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-mark">PDF</div>
+        <div>
+          <h1>OnlyPDF Scanner</h1>
+          <p class="subtitle">Privacy Policy &bull; Effective December 19, 2026</p>
+        </div>
+      </div>
+      <span class="badge"><span class="badge-dot"></span>On-Device Document Processing</span>
+    </header>
+
+    <section class="card">
+      <h2>1. Your Documents Stay on Your Device</h2>
+      <p>
+        OnlyPDF Scanner (<code>com.onlypdfscanner</code>) is designed with local-first privacy.
+        All document scanning, edge detection, image enhancement, PDF creation, compression,
+        merging, splitting, password locking, and unlocking happen directly on your Android device.
+      </p>
+      <div class="note">
+        We do <strong>not</strong> upload, read, store, or transmit your scanned PDFs, page thumbnails,
+        or document filenames to any external server.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Information Collected Automatically</h2>
+      <p>
+        While your documents remain offline on your device, the app uses trusted Google SDKs
+        to understand overall app stability and display advertisements:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Firebase Analytics &amp; Crashlytics:</strong> Collects anonymous app
+          interactions (such as feature usage counts like scanning or using PDF tools) and
+          crash stack traces so we can fix bugs. Document names, paths, and contents are never logged.
+        </li>
+        <li>
+          <strong>Google AdMob:</strong> Displays banner and interstitial ads. AdMob may use
+          your device's Advertising ID, IP address, and basic device signals to serve and measure ads.
+        </li>
+      </ul>
+      <p>
+        You can review Google's privacy practices at
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          policies.google.com/privacy
+        </a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Permissions</h2>
+      <ul>
+        <li>
+          <strong>Camera / Gallery Import:</strong> Handled on-demand by Google Play Services
+          ML Kit Document Scanner only when you initiate a scan.
+        </li>
+        <li>
+          <strong>File Picker &amp; Downloads Export:</strong> Used only when you choose a PDF
+          to process or save a copy to your device Downloads folder.
+        </li>
+        <li>
+          <strong>Network Access:</strong> Used only for Firebase diagnostics/analytics and Google AdMob.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Your Choices &amp; Data Deletion</h2>
+      <ul>
+        <li>Delete any document inside the app at any time to remove the PDF and thumbnail from device storage.</li>
+        <li>Uninstalling the app removes all locally stored app files and database records.</li>
+        <li>You can reset or limit ad personalization in Android <strong>Settings &rarr; Google &rarr; Ads</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Children's Privacy &amp; Contact</h2>
+      <p>
+        OnlyPDF Scanner is a general utility app and is not directed to children under 13.
+        We do not knowingly collect personal information from children.
+      </p>
+      <p>
+        If you have questions about this Privacy Policy, contact us at:
+        <!-- Replace with your Play Console support email before publishing -->
+        <a href="mailto:support@onlypdfscanner.app">aaligerdsolutions@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 OnlyPDF Scanner. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
